@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'nunito', sans-serif;
+    --background-color: #fff;
+    --text-color: black;
+    --elements-color: white;
+}
+
+body.dark-mode {
+    --background-color: hsl(207, 26%, 17%);
+    --text-color: white;
+    --elements-color: hsl(209, 23%, 22%);
+}
+
+.title {
+    font-weight: 500;
+}
+
+.all-country-detail {
+    max-width: 100%;
+    margin-inline: auto;
+}
+
+.country-data {
+    margin: 50px;
+}
+
+.back-btn {
+    font-family: inherit;
+    padding: 5px 30px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    box-shadow: 1px 1px 5px 1px rgba(0, 0, 0, 0.20);
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.country-data-container {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.country-data-container img {
+    width: 100%;
+    max-width: 40%;
+    height: 300px;
+}
+
+.country-card-text b {
+    font-size: 15px;
+}
+
+.country-card-text {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    row-gap: 20px;
+    column-gap: 64px;
+    max-height: 180px;
+    max-width: 300px;
+}
+
+.country-card-text p {
+    margin: 0;
+}
+
+
+.border-countries {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.border-countries h4 {
+    display: inline;
+}
+
+.border-countries a {
+    margin-left: 5px;
+    display: inline-block;
+    font-family: inherit;
+    padding: 5px 30px;
+    background-color: hsl(0, 0%, 100%);
+    box-shadow: 1px 1px 5px 1px rgba(0, 0, 0, 0.20);
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+
+@media (max-width: 1065px){
+    .country-data-container img {
+        width: 100%;
+        max-width: 70%;
+    }
+
+}
+
+
+@media(max-width: 768px) {
+    .country-data {
+        margin: 20px;
+    }
+
+    .country-data a {
+        padding-inline: 10px;
+    }
+
+    .country-data-container {
+        margin-top: 20px;
+        font-size: 15px;
+        gap: 20px;
+    }
+    .country-data-container img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .country-card-text {
+        display: flex;
+        gap: 16px;
+        max-height: unset;
+    }
+
+    .country-card-text p {
+        margin: initial;
+    }
+
+    .border-countries a {
+        margin: 5px;
+    }
+}

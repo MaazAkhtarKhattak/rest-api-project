@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Country Data</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="style2.css" />
+    <script src="script2.js" type="module" defer></script>
+  </head>
+  <body>
+    <div class="all-country-detail">
+      <header class="header-container">
+        <div class="header-content">
+          <h2 class="title"><a href="/">Where in the world?</a></h2>
+          <div class="mode-container">
+            <span class="mode-icon"
+            ><i id="icon" class="fa-regular fa-moon"></i>&nbsp;</span>
+            <span class="mode-type">Dark Mode</span>
+          </div>
+        </div>
+      </header>
+      <main class="country-data">
+        <span class="back-btn" onclick="history.back()"
+          ><i class="fa-solid fa-arrow-left-long"></i>&nbsp; Back</span
+        >
+        <div class="country-data-container">
+          <img src="" alt="" />
+          <div class="country-detail">
+            <h1 class="card-title"></h1>
+            <div class="country-card-text">
+              <p><b>Native Name: </b><span class="native-name"></span></p>
+              <p><b>Population: </b><span class="country-population"></span></p>
+              <p><b>Region: </b><span class="country-region"></span></p>
+              <p><b>Sub Region: </b><span class="country-sub-region"></span></p>
+              <p><b>Capital: </b><span class="country-capital"></span></p>
+              <p><b>Top Level Domain: </b><span class="domain-name"></span></p>
+              <p><b>Currency: </b><span class="currency-name"></span></p>
+              <p><b>Languages: </b><span class="country-language"></span></p>
+            </div>
+            <div class="border-countries">
+              <h4>Border Countries:</h4>  
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
